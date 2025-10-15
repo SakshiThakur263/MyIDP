@@ -1,0 +1,6 @@
+@MyIDP_HostAddress = http://localhost:5101
+
+GET {{MyIDP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
